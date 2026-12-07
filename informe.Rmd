@@ -1,0 +1,28 @@
+---
+title: "informe.Rmd"
+author: "Claudia Frías Cabello"
+date: "2026-12-07"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Evaluación práctica de Git y RStudio.
+
+```{r exploración de datos, echo=FALSE}
+library(dplyr)
+
+summary(iris)
+
+library(ggplot2)
+
+iris |> 
+  ggplot(aes(x = Sepal.Length, y = Sepal.Width))+
+  geom_jitter(width = 0.4)+
+  labs(title = "Diagrama de dispersión", x = "Largura del sépalo", y = "Anchura del sépalo")
+
+
+```
+
